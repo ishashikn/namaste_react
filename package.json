@@ -1,0 +1,36 @@
+{
+  "name": "namaste_react",
+  "version": "1.0.0",
+  "description": "this is Namaste React",
+  "keywords": [
+    "#react"
+  ],
+  "homepage": "https://github.com/ishashikn/namaste_react#readme",
+  "bugs": {
+    "url": "https://github.com/ishashikn/namaste_react/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ishashikn/namaste_react.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "scripts": {
+    "start":"parcel index.html",
+    "build":"parcel build index.html",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.1"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+ "browserslist": [
+  "last 10 chrome versions",
+  "last 10 firefox versions",
+  "last 10 safari versions"
+ ]
+}

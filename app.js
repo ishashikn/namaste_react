@@ -1,3 +1,6 @@
+import React from "react";
+import ReactDOM from "react-dom/client";
+
 /*
 const heading = document.getElementById("heading");
 heading.innerText="Hello world from Js";
